@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AdvancedDJs</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+</head>
+<body>
+  <header class="portada">
+    <div class="dj-left">
+      <h2 class="neon">Cristian Paez DJ</h2>
+      <p>Progressive House, Melodic House & Techno</p>
+    </div>
+    <div class="logo-center">
+      <h1 class="neon">advanceddjs</h1>
+      <p class="frase">la música que alegra tu vida</p>
+      <div class="logo-ad">AD</div>
+    </div>
+    <div class="dj-right">
+      <h2 class="neon">Victor Fernandez DJ</h2>
+      <p>Indie Dance – Trance – House</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre"><h2>Sobre mí</h2><p>Texto de ejemplo...</p></section>
+    <section id="servicios"><h2>Servicios</h2><p>Texto de ejemplo...</p></section>
+
+    <section id="galeria" class="galeria">
+      <h2>Galería</h2>
+      <div class="grid">
+        <img src="img/galeria/img1.jpg" alt="Imagen 1" onclick="openLightbox(this)">
+        <img src="img/galeria/img2.jpg" alt="Imagen 2" onclick="openLightbox(this)">
+        <img src="img/galeria/img3.jpg" alt="Imagen 3" onclick="openLightbox(this)">
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <div class="contact-buttons">
+        <a href="https://wa.me/543584871451" target="_blank" class="btn whatsapp">WhatsApp</a>
+        <a href="https://instagram.com/advanceddjs" target="_blank" class="btn instagram">Instagram</a>
+        <a href="mailto:avanzadodjs@gmail.com" class="btn email">Email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <button id="play-btn">▶ Play</button>
+    <audio id="player" src="music/track.mp3"></audio>
+  </footer>
+
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <span class="close">&times;</span>
+    <img id="lightbox-img" src="" alt="Imagen ampliada">
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
